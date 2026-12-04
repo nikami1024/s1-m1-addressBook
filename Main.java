@@ -12,8 +12,8 @@ public class Main {
         System.out.println(house1.getFullAddress());
 
         System.out.println("\nElections of new mayors...");
-        miami.setMajor("Eileen Higgins");
-        columbus.setMajor("Andrew Ginther");
+        miami.setNewMajor("Eileen Higgins");
+        columbus.setNewMajor("Andrew Ginther");
 
         System.out.println("\nCities with new major names:");
         System.out.println(miami.toString());

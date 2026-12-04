@@ -1,12 +1,16 @@
+// Immutable class
 public final class Building {
     private final String address;
+    // Protected City object
     private final City city;
     private final String state;
+    // Protected variable
     private final int postcode;
     private final String country;
 
     public Building(String address, City city, String state, int postcode, String country) {
         this.address = address;
+        // Creating a copy of existing object
         this.city = new City(city.getCityName(), city.getMajorName());
         this.state = state;
         this.postcode = postcode;

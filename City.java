@@ -1,3 +1,4 @@
+// Mutable class
 public class City {
     public String cityName;
     public String major;
@@ -7,7 +8,7 @@ public class City {
         this.major = major;
     }
 
-    public void setMajor(String newMajorName) {
+    public void setNewMajor(String newMajorName) {
         this.major = newMajorName;
     }
 
