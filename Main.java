@@ -23,7 +23,7 @@ public class Main {
         System.out.println(house1.getFullAddress());
         System.out.println("(still unchanged major name)");
 
-        System.out.println("\nIs Miami city object and house city object are different objects?");
+        System.out.println("\nAre the Miami city object and the house1 city object different objects?");
         System.out.println(miami.hashCode()!=house1.getCityObject().hashCode()?"TRUE":"FALSE");
     }
 }
